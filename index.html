@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Productivity Hub</title>
+    <!-- Fonts: Outfit -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- App Container -->
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="logo-details">
+                <i class='bx bx-book-reader icon'></i>
+                <div class="logo_name">StudyHub</div>
+                <i class='bx bx-menu' id="btn"></i>
+            </div>
+            <ul class="nav-list">
+                <li>
+                    <a href="#" data-target="home" class="active">
+                        <i class='bx bx-home-alt'></i>
+                        <span class="links_name">Home</span>
+                    </a>
+                    <span class="tooltip">Home</span>
+                </li>
+                <li>
+                    <a href="#" data-target="dashboard">
+                        <i class='bx bx-grid-alt'></i>
+                        <span class="links_name">Dashboard</span>
+                    </a>
+                    <span class="tooltip">Dashboard</span>
+                </li>
+                <li>
+                    <a href="#" data-target="planner">
+                        <i class='bx bx-task'></i>
+                        <span class="links_name">Study Planner</span>
+                    </a>
+                    <span class="tooltip">Study Planner</span>
+                </li>
+                <li>
+                    <a href="#" data-target="habits">
+                        <i class='bx bx-check-shield'></i>
+                        <span class="links_name">Habits</span>
+                    </a>
+                    <span class="tooltip">Habits</span>
+                </li>
+                <li>
+                    <a href="#" data-target="expenses">
+                        <i class='bx bx-wallet'></i>
+                        <span class="links_name">Expenses</span>
+                    </a>
+                    <span class="tooltip">Expenses</span>
+                </li>
+                <li>
+                    <a href="#" data-target="notes">
+                        <i class='bx bx-notepad'></i>
+                        <span class="links_name">Notes</span>
+                    </a>
+                    <span class="tooltip">Notes</span>
+                </li>
+                <li>
+                    <a href="#" data-target="settings">
+                        <i class='bx bx-cog'></i>
+                        <span class="links_name">Settings</span>
+                    </a>
+                    <span class="tooltip">Settings</span>
+                </li>
+                <li class="profile">
+                    <div class="profile-details">
+                        <img src="https://ui-avatars.com/api/?name=Student&background=random" alt="profileImg" id="profileImg">
+                        <div class="name_job">
+                            <div class="name">Student User</div>
+                            <div class="job">Premium Member</div>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Top Header -->
+            <header class="top-header">
+                <div class="search-box">
+                    <i class='bx bx-search'></i>
+                    <input type="text" placeholder="Search tasks, notes..." id="globalSearch">
+                </div>
+                <div class="header-actions">
+                    <div class="theme-toggle" id="themeToggleBtn">
+                        <i class='bx bx-moon'></i>
+                    </div>
+                    <div class="notifications">
+                        <i class='bx bx-bell'></i>
+                        <span class="badge" id="notificationBadge">0</span>
+                        <div class="notification-dropdown" id="notificationDropdown">
+                            <p class="text-muted p-3">No new notifications</p>
+                        </div>
+                    </div>
+                    <div class="user-profile-header">
+                        <img src="https://ui-avatars.com/api/?name=Student+User&background=6c5ce7&color=fff" alt="User" id="headerProfileImg">
+                    </div>
+                </div>
+            </header>
+
+            <!-- Sections Container -->
+            <div class="sections-container">
+                <!-- Motivation Banner (visible everywhere except Home & Settings) -->
+                <div class="motivation-banner d-none" id="motivationBanner">
+                    <p id="quoteText">"The secret of getting ahead is getting started."</p>
+                    <span id="quoteAuthor">- Mark Twain</span>
+                </div>
+
+                <!-- Section: Home -->
+                <section id="home" class="page-section active">
+                    <div class="hero">
+                        <div class="hero-content">
+                            <h1>Manage Your Study, Habits, and Expenses in One Place</h1>
+                            <p>Boost your productivity with a beautiful all-in-one dashboard designed exclusively for students.</p>
+                            <div class="hero-actions">
+                                <button class="btn btn-primary" id="btnGetStarted">Get Started</button>
+                                <button class="btn btn-outline" id="btnExplore">Explore Features</button>
+                            </div>
+                        </div>
+                        <div class="hero-graphic">
+                            <div class="glass-card decorative-card card-1"><i class='bx bx-bar-chart-alt-2'></i></div>
+                            <div class="glass-card decorative-card card-2"><i class='bx bx-book-reader' ></i></div>
+                            <div class="glass-card decorative-card card-3"><i class='bx bx-wallet-alt' ></i></div>
+                        </div>
+                    </div>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <i class='bx bx-task'></i>
+                            <h3>Study Planner</h3>
+                            <p>Track deadlines, subjects, and assignments effortlessly.</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class='bx bx-check-shield'></i>
+                            <h3>Habit Tracker</h3>
+                            <p>Build good routines and view weekly progress streaks.</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class='bx bx-wallet'></i>
+                            <h3>Expense Tracker</h3>
+                            <p>Keep your finances in check with beautiful visual breakdowns.</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class='bx bx-notepad'></i>
+                            <h3>Smart Notes</h3>
+                            <p>Write, edit, and organize important study notes securely.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section: Dashboard -->
+                <section id="dashboard" class="page-section d-none">
+                    <div class="section-header">
+                        <h2>Dashboard Overview</h2>
+                        <p>Your daily snapshot.</p>
+                    </div>
+                    <div class="overview-cards">
+                        <div class="stat-card">
+                            <div class="stat-icon bg-blue"><i class='bx bx-task'></i></div>
+                            <div class="stat-details">
+                                <h3>Today's Tasks</h3>
+                                <div class="stat-value" id="dashTaskCount">0/0</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon bg-purple"><i class='bx bx-check-circle'></i></div>
+                            <div class="stat-details">
+                                <h3>Habits Done</h3>
+                                <div class="stat-value" id="dashHabitCount">0/0</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon bg-green"><i class='bx bx-wallet'></i></div>
+                            <div class="stat-details">
+                                <h3>Expenses This Month</h3>
+                                <div class="stat-value" id="dashExpenseTotal">$0.00</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="charts-grid">
+                        <div class="chart-container">
+                            <h3>Study Progress (Past 7 Days)</h3>
+                            <canvas id="dashboardTaskChart"></canvas>
+                        </div>
+                        <div class="chart-container">
+                            <h3>Monthly Expense Flow</h3>
+                            <canvas id="dashboardExpenseChart"></canvas>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section: Study Planner -->
+                <section id="planner" class="page-section d-none">
+                    <div class="section-header">
+                        <h2>Study Planner</h2>
+                        <button class="btn btn-primary" id="btnAddTask"><i class='bx bx-plus'></i> Add Task</button>
+                    </div>
+                    
+                    <div class="planner-stats">
+                        <div class="progress-container">
+                            <div class="progress-header">
+                                <span>Completion Progress</span>
+                                <span id="taskProgressText">0%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" id="taskProgressBar"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Add Task Form -->
+                    <div class="form-container glass-panel d-none" id="addTaskForm">
+                        <h3>New Study Task</h3>
+                        <form id="taskForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Task Name</label>
+                                    <input type="text" id="taskName" required placeholder="e.g. Read Chapter 5">
+                                </div>
+                                <div class="form-group">
+                                    <label>Subject</label>
+                                    <input type="text" id="taskSubject" required placeholder="e.g. Biology">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Deadline</label>
+                                <input type="datetime-local" id="taskDeadline" required>
+                            </div>
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary">Save Task</button>
+                                <button type="button" class="btn btn-outline" id="btnCancelTask">Cancel</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="items-list" id="tasksList">
+                        <!-- Tasks inject here -->
+                    </div>
+                </section>
+
+                <!-- Section: Habit Tracker -->
+                <section id="habits" class="page-section d-none">
+                    <div class="section-header">
+                        <h2>Habit Tracker</h2>
+                        <button class="btn btn-primary" id="btnAddHabit"><i class='bx bx-plus'></i> Add Habit</button>
+                    </div>
+
+                    <!-- Add Habit Form -->
+                    <div class="form-container glass-panel d-none" id="addHabitForm">
+                        <h3>New Habit</h3>
+                        <form id="habitForm">
+                            <div class="form-group">
+                                <label>Habit Name</label>
+                                <input type="text" id="habitName" required placeholder="e.g. Exercise, Reading">
+                            </div>
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary">Save Habit</button>
+                                <button type="button" class="btn btn-outline" id="btnCancelHabit">Cancel</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="habits-grid" id="habitsList">
+                        <!-- Habits inject here -->
+                    </div>
+                </section>
+
+                <!-- Section: Expenses -->
+                <section id="expenses" class="page-section d-none">
+                    <div class="section-header">
+                        <h2>Expense Tracker</h2>
+                        <button class="btn btn-primary" id="btnAddTransaction"><i class='bx bx-plus'></i> Add Log</button>
+                    </div>
+
+                    <div class="expenses-overview">
+                        <div class="expense-summary-card balance">
+                            <h3>Balance</h3>
+                            <h2 id="expBalance">$0.00</h2>
+                        </div>
+                        <div class="expense-summary-card income">
+                            <h3>Income</h3>
+                            <h2 id="expIncome">$0.00</h2>
+                        </div>
+                        <div class="expense-summary-card expense">
+                            <h3>Expenses</h3>
+                            <h2 id="expExpense">$0.00</h2>
+                        </div>
+                    </div>
+
+                    <!-- Add Transaction Form -->
+                    <div class="form-container glass-panel d-none" id="addTransForm">
+                        <h3>New Transaction</h3>
+                        <form id="transactionForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Type</label>
+                                    <select id="transType" required>
+                                        <option value="expense">Expense</option>
+                                        <option value="income">Income</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Amount</label>
+                                    <input type="number" id="transAmount" step="0.01" min="0" required placeholder="0.00">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Category</label>
+                                    <select id="transCategory" required>
+                                        <option value="Food">Food</option>
+                                        <option value="Travel">Travel</option>
+                                        <option value="Shopping">Shopping</option>
+                                        <option value="Entertainment">Entertainment</option>
+                                        <option value="Bills">Bills</option>
+                                        <option value="Salary">Salary</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Description</label>
+                                    <input type="text" id="transDesc" required placeholder="Coffee, Rent, etc.">
+                                </div>
+                            </div>
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary">Save</button>
+                                <button type="button" class="btn btn-outline" id="btnCancelTrans">Cancel</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="expenses-content">
+                        <div class="transactions-list">
+                            <h3>Recent Transactions</h3>
+                            <div id="transactionsListContainer" class="mt-2">
+                                <!-- Transactions inject here -->
+                            </div>
+                        </div>
+                        <div class="expense-chart-side">
+                            <h3>Expenses by Category</h3>
+                            <canvas id="expenseCategoryChart"></canvas>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section: Notes -->
+                <section id="notes" class="page-section d-none">
+                    <div class="section-header">
+                        <h2>Study Notes</h2>
+                        <button class="btn btn-primary" id="btnAddNote"><i class='bx bx-plus'></i> New Note</button>
+                    </div>
+
+                    <!-- Add Note Form -->
+                    <div class="form-container glass-panel d-none" id="addNoteForm">
+                        <h3 id="noteFormTitle">New Note</h3>
+                        <form id="noteForm">
+                            <input type="hidden" id="noteId">
+                            <div class="form-group">
+                                <label>Title</label>
+                                <input type="text" id="noteTitle" required placeholder="Note Title">
+                            </div>
+                            <div class="form-group">
+                                <label>Content</label>
+                                <textarea id="noteContent" rows="6" required placeholder="Write your notes here..."></textarea>
+                            </div>
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary">Save Note</button>
+                                <button type="button" class="btn btn-outline" id="btnCancelNote">Cancel</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="notes-grid" id="notesList">
+                        <!-- Notes inject here -->
+                    </div>
+                </section>
+
+                <!-- Section: Settings -->
+                <section id="settings" class="page-section d-none">
+                    <div class="section-header">
+                        <h2>Settings</h2>
+                    </div>
+                    
+                    <div class="settings-grid">
+                        <div class="settings-card">
+                            <h3>Appearance</h3>
+                            <div class="setting-item">
+                                <span>Dark Mode</span>
+                                <label class="switch">
+                                    <input type="checkbox" id="settingDarkMode">
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="settings-card">
+                            <h3>Data Management</h3>
+                            <p class="text-muted mb-3">Clear all your saved data. This action cannot be undone.</p>
+                            <button class="btn btn-danger" id="btnFactoryReset"><i class='bx bx-trash'></i> Reset All Data</button>
+                        </div>
+
+                        <div class="settings-card">
+                            <h3>Profile</h3>
+                            <div class="form-group">
+                                <label>Display Name</label>
+                                <input type="text" id="settingName" value="Student User">
+                            </div>
+                            <button class="btn btn-primary mt-2" id="btnSaveProfile">Save Profile</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            
+            <footer>
+                <p>&copy; 2026 Student Productivity Hub. Built for success.</p>
+                <div class="social-links">
+                    <a href="#"><i class='bx bxl-github'></i></a>
+                    <a href="#"><i class='bx bxl-twitter'></i></a>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Main JS -->
+    <script src="app.js"></script>
+</body>
+</html>

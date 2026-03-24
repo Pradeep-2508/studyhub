@@ -1,0 +1,967 @@
+node.exe : 
+At C:\Program Files\nodejs\npx.ps1:29 char:3
++   & $NODE_EXE $NPX_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String)  
+   [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+style.css
+   [2m11:19[22m   [31m[31m???[39m  Expected 
+"#FFFFFF" to be "#FFF"                                 
+                                         
+[2mcolor-hex-length[22m
+   [2m12:17[22m   [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+   [2m12:17[22m   [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+   [2m12:37[22m   [31m[31m???[39m  Expected "0.7" 
+to be "70%"                                            
+                                   
+[2malpha-value-notation[22m
+   [2m13:16[22m   [31m[31m???[39m  Expected 
+"#FFFFFF" to be "#FFF"                                 
+                                         
+[2mcolor-hex-length[22m
+   [2m18:5[22m    [31m[31m???[39m  Unexpected 
+empty line before custom property                      
+                                       
+[2mcustom-property-empty-line-before[22m
+   [2m22:5[22m    [31m[31m???[39m  Unexpected 
+empty line before custom property                      
+                                       
+[2mcustom-property-empty-line-before[22m
+   [2m25:5[22m    [31m[31m???[39m  Unexpected 
+empty line before custom property                      
+                                       
+[2mcustom-property-empty-line-before[22m
+   [2m25:28[22m   [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+   [2m25:28[22m   [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+   [2m25:47[22m   [31m[31m???[39m  Expected 
+"0.05" to be "5%"                                      
+                                         
+[2malpha-value-notation[22m
+   [2m26:29[22m   [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+   [2m26:29[22m   [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+   [2m26:48[22m   [31m[31m???[39m  Expected 
+"0.08" to be "8%"                                      
+                                         
+[2malpha-value-notation[22m
+   [2m27:30[22m   [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+   [2m27:30[22m   [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+   [2m27:49[22m   [31m[31m???[39m  Expected 
+"0.15" to be "15%"                                     
+                                         
+[2malpha-value-notation[22m
+   [2m29:5[22m    [31m[31m???[39m  Unexpected 
+empty line before custom property                      
+                                       
+[2mcustom-property-empty-line-before[22m
+   [2m39:17[22m   [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+   [2m39:17[22m   [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+   [2m39:34[22m   [31m[31m???[39m  Expected "0.7" 
+to be "70%"                                            
+                                   
+[2malpha-value-notation[22m
+   [2m45:5[22m    [31m[31m???[39m  Unexpected 
+empty line before custom property                      
+                                       
+[2mcustom-property-empty-line-before[22m
+   [2m45:28[22m   [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+   [2m45:28[22m   [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+   [2m45:42[22m   [31m[31m???[39m  Expected "0.2" 
+to be "20%"                                            
+                                   
+[2malpha-value-notation[22m
+   [2m46:29[22m   [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+   [2m46:29[22m   [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+   [2m46:43[22m   [31m[31m???[39m  Expected "0.3" 
+to be "30%"                                            
+                                   
+[2malpha-value-notation[22m
+   [2m47:30[22m   [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+   [2m47:30[22m   [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+   [2m47:44[22m   [31m[31m???[39m  Expected "0.4" 
+to be "40%"                                            
+                                   
+[2malpha-value-notation[22m
+   [2m54:18[22m   [31m[31m???[39m  Unexpected 
+quotes around "Outfit"                                 
+                                       
+[2mfont-family-name-quotes[22m
+   [2m71:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+   [2m92:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+   [2m97:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m102:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m107:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m111:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m115:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m139:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m150:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m154:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m154:15[22m   [31m[31m???[39m  Expected class 
+selector ".logo_name" to be kebab-case                 
+                                   
+[2mselector-class-pattern[22m
+  [2m162:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m162:30[22m   [31m[31m???[39m  Expected class 
+selector ".logo_name" to be kebab-case                 
+                                   
+[2mselector-class-pattern[22m
+  [2m167:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m172:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m181:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m186:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m203:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m219:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m223:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m226:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m231:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m231:16[22m   [31m[31m???[39m  Expected class 
+selector ".links_name" to be kebab-case                
+                                   
+[2mselector-class-pattern[22m
+  [2m236:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m236:31[22m   [31m[31m???[39m  Expected class 
+selector ".links_name" to be kebab-case                
+                                   
+[2mselector-class-pattern[22m
+  [2m246:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m251:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m257:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m260:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m265:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m269:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m283:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m300:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m310:1[22m    [31m[31m???[39m  Expected 
+selector ".search-box i" to come before selector 
+".nav-list li a i", at line 226                
+[2mno-descending-specificity[22m
+  [2m310:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m314:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m329:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m342:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m346:1[22m    [31m[31m???[39m  Expected 
+selector ".theme-toggle i" to come before selector 
+".nav-list li a i", at line 226              
+[2mno-descending-specificity[22m
+  [2m346:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m346:18[22m   [31m[31m???[39m  Expected 
+selector ".notifications i" to come before selector 
+".nav-list li a i", at line 226             
+[2mno-descending-specificity[22m
+  [2m350:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m365:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m379:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m383:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m415:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m420:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m430:1[22m    [31m[31m???[39m  Expected empty 
+line before at-rule                                    
+                                   
+[2mat-rule-empty-line-before[22m
+  [2m430:12[22m   [31m[31m???[39m  Expected 
+keyframe name "fadeIn" to be kebab-case                
+                                         
+[2mkeyframes-name-pattern[22m
+  [2m431:10[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m432:8[22m    [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m441:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m446:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m458:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m462:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m466:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m469:1[22m    [31m[31m???[39m  Expected 
+selector ".form-group" to come before selector 
+".form-row .form-group", at line 466             
+[2mno-descending-specificity[22m
+  [2m469:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m474:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m480:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m490:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m492:27[22m   [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+  [2m492:27[22m   [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+  [2m492:46[22m   [31m[31m???[39m  Expected "0.1" 
+to be "10%"                                            
+                                   
+[2malpha-value-notation[22m
+  [2m494:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m512:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m516:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m523:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m529:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m533:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m541:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m545:41[22m   [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+  [2m545:41[22m   [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+  [2m545:60[22m   [31m[31m???[39m  Expected "0.2" 
+to be "20%"                                            
+                                   
+[2malpha-value-notation[22m
+  [2m545:66[22m   [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+  [2m545:66[22m   [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+  [2m545:84[22m   [31m[31m???[39m  Expected "0.2" 
+to be "20%"                                            
+                                   
+[2malpha-value-notation[22m
+  [2m555:9[22m    [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m556:9[22m    [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m556:90[22m   [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+  [2m556:90[22m   [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+  [2m556:110[22m  [31m[31m???[39m  Expected "0.2" 
+to be "20%"                                            
+                                   
+[2malpha-value-notation[22m
+  [2m556:116[22m  [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+  [2m556:116[22m  [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+  [2m556:135[22m  [31m[31m???[39m  Expected "0.2" 
+to be "20%"                                            
+                                   
+[2malpha-value-notation[22m
+  [2m557:9[22m    [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m557:92[22m   [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+  [2m557:92[22m   [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+  [2m557:110[22m  [31m[31m???[39m  Expected "0.2" 
+to be "20%"                                            
+                                   
+[2malpha-value-notation[22m
+  [2m557:116[22m  [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+  [2m557:116[22m  [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+  [2m557:134[22m  [31m[31m???[39m  Expected "0.2" 
+to be "20%"                                            
+                                   
+[2malpha-value-notation[22m
+  [2m560:33[22m   [31m[31m???[39m  Unexpected 
+unit                                                   
+                                       
+[2mlength-zero-no-unit[22m
+  [2m562:35[22m   [31m[31m???[39m  Unexpected 
+unit                                                   
+                                       
+[2mlength-zero-no-unit[22m
+  [2m570:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m578:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m582:1[22m    [31m[31m???[39m  Expected 
+selector ".feature-card i" to come before selector 
+".nav-list li a i", at line 226              
+[2mno-descending-specificity[22m
+  [2m582:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m587:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m590:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m602:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m612:18[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m613:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m622:10[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m622:24[22m   [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+  [2m622:24[22m   [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+  [2m622:43[22m   [31m[31m???[39m  Expected "0.1" 
+to be "10%"                                            
+                                   
+[2malpha-value-notation[22m
+  [2m623:12[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m623:26[22m   [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+  [2m623:26[22m   [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+  [2m623:46[22m   [31m[31m???[39m  Expected "0.1" 
+to be "10%"                                            
+                                   
+[2malpha-value-notation[22m
+  [2m624:11[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m624:25[22m   [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+  [2m624:25[22m   [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+  [2m624:43[22m   [31m[31m???[39m  Expected "0.1" 
+to be "10%"                                            
+                                   
+[2malpha-value-notation[22m
+  [2m631:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m644:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m652:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m662:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m668:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m674:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m680:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m694:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m705:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m709:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m713:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m718:1[22m    [31m[31m???[39m  Expected 
+selector ".item-title" to come before selector 
+".item-card.completed .item-title", at line 709  
+[2mno-descending-specificity[22m
+  [2m718:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m723:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m729:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m734:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m737:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m741:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m753:12[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m753:26[22m   [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+  [2m753:26[22m   [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+  [2m753:44[22m   [31m[31m???[39m  Expected "0.1" 
+to be "10%"                                            
+                                   
+[2malpha-value-notation[22m
+  [2m754:18[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m755:13[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m755:27[22m   [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+  [2m755:27[22m   [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+  [2m755:45[22m   [31m[31m???[39m  Expected "0.1" 
+to be "10%"                                            
+                                   
+[2malpha-value-notation[22m
+  [2m756:19[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m764:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m771:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m778:18[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m779:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m780:17[22m   [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+  [2m780:17[22m   [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+  [2m780:37[22m   [31m[31m???[39m  Expected "0.2" 
+to be "20%"                                            
+                                   
+[2malpha-value-notation[22m
+  [2m790:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m796:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m806:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m807:17[22m   [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+  [2m807:17[22m   [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+  [2m807:36[22m   [31m[31m???[39m  Expected "0.1" 
+to be "10%"                                            
+                                   
+[2malpha-value-notation[22m
+  [2m810:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m814:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m825:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m834:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m850:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m859:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m868:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m876:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m884:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m889:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m896:17[22m   [31m[31m???[39m  Expected 
+"rgba" to be "rgb"                                     
+                                         
+[2mcolor-function-alias-notation[22m
+  [2m896:17[22m   [31m[31m???[39m  Expected 
+modern color-function notation                         
+                                         
+[2mcolor-function-notation[22m
+  [2m896:36[22m   [31m[31m???[39m  Expected "0.1" 
+to be "10%"                                            
+                                   
+[2malpha-value-notation[22m
+  [2m900:16[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m901:15[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m902:23[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m903:22[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m911:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m921:18[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m922:15[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m923:14[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m924:14[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m925:12[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m926:16[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m927:15[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m935:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m941:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m947:1[22m    [31m[31m???[39m  Expected empty 
+line before rule                                       
+                                   
+[2mrule-empty-line-before[22m
+  [2m956:9[22m    [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m957:1[22m    [31m[31m???[39m  Expected 
+selector ".switch input" to come before selector 
+".form-group input:focus", at line 490         
+[2mno-descending-specificity[22m
+  [2m957:15[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m958:9[22m    [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m958:75[22m   [31m[31m???[39m  Expected 
+shorthand property "inset"                             
+                                         [2mdeclaratio
+n-block-no-redundant-longhand-properties[22m
+  [2m959:17[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m974:1[22m    [31m[31m???[39m  Expected 
+selector "footer p" to come before selector 
+".motivation-banner p", at line 415                 
+[2mno-descending-specificity[22m
+  [2m974:10[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m975:15[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m976:1[22m    [31m[31m???[39m  Expected 
+selector ".social-links a" to come before selector 
+".nav-list li a", at line 210                
+[2mno-descending-specificity[22m
+  [2m976:17[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m977:1[22m    [31m[31m???[39m  Expected 
+selector ".social-links a:hover" to come before 
+selector ".nav-list li a:hover", at line 219    
+[2mno-descending-specificity[22m
+  [2m980:8[22m    [31m[31m???[39m  Expected 
+"context" media feature range notation                 
+                                         
+[2mmedia-feature-range-notation[22m
+  [2m983:15[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m985:1[22m    [31m[31m???[39m  Expected empty 
+line before at-rule                                    
+                                   
+[2mat-rule-empty-line-before[22m
+  [2m985:8[22m    [31m[31m???[39m  Expected 
+"context" media feature range notation                 
+                                         
+[2mmedia-feature-range-notation[22m
+  [2m988:19[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m989:36[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m992:11[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m994:19[22m   [31m[31m???[39m  Expected no 
+more than 1 declaration                                
+                                      
+[2mdeclaration-block-single-line-max-declarations[22m
+  [2m996:1[22m    [31m[31m???[39m  Expected empty 
+line before at-rule                                    
+                                   
+[2mat-rule-empty-line-before[22m
+  [2m996:8[22m    [31m[31m???[39m  Expected 
+"context" media feature range notation                 
+                                         
+[2mmedia-feature-range-notation[22m
+
+[31m???[39m 238 problems ([31m238 errors[39m, 
+[33m0 warnings[39m)
+  186 errors potentially fixable with the "--fix" 
+option.
+
